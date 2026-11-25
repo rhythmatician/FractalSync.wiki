@@ -39,7 +39,19 @@ Draft revision [`23d7624`](https://github.com/rhythmatician/FractalSync/commit/2
 
 The same finite run has per-step and accumulated energy Taylor-remainder bounds. The accumulated bound retains the sum of the linear energy changes, so it is not a conservation or total energy-drift claim. See the [energy analysis](https://github.com/rhythmatician/FractalSync/blob/23d7624038e5616fe20cad86f6b5c831232ef9a1/docs/research/159-local-energy-bounds.md).
 
-The formal model reevaluates its fixed-command drive at each phase point; the runtime holds a supplied control covector through Runge–Kutta stages while recomputing drag. The draft bounds the resulting acceleration discrepancy in terms of control-construction error and displacement from the initial state. Applying it to runtime still requires stage displacement and domain bounds, truncation and storage residuals, and arithmetic evidence. Changing commands, impulses, combined steering, and continuation beyond the local interval remain separate. See [held-control residuals](https://github.com/rhythmatician/FractalSync/blob/23d7624038e5616fe20cad86f6b5c831232ef9a1/docs/research/159-held-control-residual.md).
+The reference model reevaluates its fixed-command drive at each phase point; the runtime holds a supplied control covector through Runge–Kutta stages while recomputing drag. The newer [held-control RK analysis](https://github.com/rhythmatician/FractalSync/blob/6e3fea1725246787fc4e56dac3724c8ff2235f07/docs/research/159-held-runge-kutta.md) certifies the exact-real mechanical stages and complete finite histories for this fixture when the drive covector is constructed exactly at each outer-step anchor. For $m\geq16$ outer steps, its phase interpolant differs from the continuously reevaluated reference by at most $3/(16m)$ throughout $T=1/576$, for any positive number of equal internal substeps. This is a first-order bound for that comparison; it does not claim fourth-order convergence or that four internal substeps improve the displayed phase bound.
+
+## A signed work ledger
+
+The [signed-work extension](https://github.com/rhythmatician/FractalSync/blob/6e3fea1725246787fc4e56dac3724c8ff2235f07/docs/research/159-rk-work-ledger.md) evaluates drive-plus-drag power at the same mathematical RK stages and uses the same weights as the mechanical update. Work may be positive or negative. For $m\geq16$ outer steps and $n>0$ equal internal substeps, every stored prefix satisfies
+
+$$
+\left|E(y_k)-E(y_0)-W^{(k)}\right|\leq\frac{1}{8mn}.
+$$
+
+The proof also identifies the continuously reevaluated reference's accumulated work with its actual power integral. Affine interpolants through stored outer states and work samples converge uniformly to the same reference phase and cumulative work on the interval. The work bound improves with the number of internal substeps, but that alone does not eliminate the outer held-control discrepancy. The estimate concerns energy change minus signed work; it does not claim energy is conserved or limit the total driven energy change.
+
+These are exact-real results for the specified fixture and caller policy, not a certificate of compiled runtime behavior. Rounded control construction, provider and query execution, floating-point stage and work arithmetic, summation, and operational acceptance require separate evidence. Changing commands, impulses, combined steering, and continuation beyond the local interval remain open.
 
 ## Steering and visual frames
 
