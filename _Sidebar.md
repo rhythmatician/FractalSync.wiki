@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Project Overview]]
+- [[Artistic Vision and Design Philosophy]]
 - [[Glossary]]
 
 **Geometry and mechanics**

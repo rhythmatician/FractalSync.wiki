@@ -1,5 +1,7 @@
 # Mathematical Foundations
 
+For the artistic aims that guide this work, see [[Artistic Vision and Design Philosophy]].
+
 The full authority for formulas and their canonical/candidate/research status is the [equation catalog](https://github.com/rhythmatician/FractalSync/blob/main/docs/equations.md). This page collects the main dependency chain so a reader can understand why the pieces fit together.
 
 ## From Shore distance to a metric

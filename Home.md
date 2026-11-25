@@ -7,6 +7,7 @@ This wiki is the project's **curated knowledge base**: a guide to the ideas, est
 ## Start here
 
 - [[Project Overview]] — what the system is trying to accomplish and how the components fit together.
+- [[Artistic Vision and Design Philosophy]] — what the performance should reveal and how to judge its artistic success.
 - [[Glossary]] — domain vocabulary and distinctions that matter across the project.
 - [[Mathematical Foundations]] — the local ruler, metric, and mechanical model.
 - [[Intrinsic Geometry and Navigation]] — distance, Shore crossings, target sets, and local charts.
