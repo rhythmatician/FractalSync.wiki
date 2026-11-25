@@ -40,6 +40,12 @@ For an ideal 1-Lipschitz distance field $D$ and positive query scale $h$, the no
 
 The draft's Lean-checked results give a quadratic local approximation error when the actual differential has the stated bound on the full query segment. They also bound the effect of provider value errors and a recomputed ruler, provided the necessary error certificates hold. These are conditional mathematical contracts, not certificates that the current raster, floating-point evaluation, gradient, or Hessian meets them. A finite sampled window alone cannot universally certify the topology of the underlying Shore. See the [normalized-field analysis](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-normalized-distance-fields.md) and [provider stencil certificates](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-provider-stencil-certificates.md).
 
+## A concrete fixture and its limits
+
+At draft revision [`4b64913`](https://github.com/rhythmatician/FractalSync/commit/4b64913b9cf0f131beb9c29ae42214e28175dc1a), Lean checks all 256 literal coefficients of a nonconstant quadratic test fixture against its reference samples. For $P(x,y)=x^2+2xy-3y^2$, the reconstruction's reference is $P_h=P-h^2$: the bias must be included when comparing values. On the full half-open halo, the checked value, differential, and Hessian errors relative to $P_h$ are bounded by $2^{-48}$, $2^{-43}$, and $2^{-38}$ respectively; the differential and Hessian bounds use the coordinate maximum norm. A separate result gives the Euclidean gradient bound $2^{-43}$. See the [fixture provenance](https://github.com/rhythmatician/FractalSync/blob/4b64913b9cf0f131beb9c29ae42214e28175dc1a/docs/research/162-concrete-asset-instance.md) and [Lean fidelity statements](https://github.com/rhythmatician/FractalSync/blob/4b64913b9cf0f131beb9c29ae42214e28175dc1a/formal/FractalSync/ConcreteAssetFidelity.lean).
+
+These bounds concern this mathematical fixture, not a production distance asset. The extraction model checks separately rounded binary64 operations against exact rational rounding, but compiled-Rust equality, possible fused operations, machine indexing, masks, and floating-point query evaluation remain separate obligations.
+
 ## Ownership and references
 
 - [#167 — Map and GeometryProvider error budgets](https://github.com/rhythmatician/FractalSync/issues/167): common error aggregation and adaptive query/refinement decisions.
