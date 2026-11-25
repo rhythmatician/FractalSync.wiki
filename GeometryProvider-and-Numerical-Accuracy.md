@@ -46,6 +46,8 @@ At draft revision [`4b64913`](https://github.com/rhythmatician/FractalSync/commi
 
 These bounds concern this mathematical fixture, not a production distance asset. The extraction model checks separately rounded binary64 operations against exact rational rounding, but compiled-Rust equality, possible fused operations, machine indexing, masks, and floating-point query evaluation remain separate obligations.
 
+The later [local fixture analysis](https://github.com/rhythmatician/FractalSync/blob/23d7624038e5616fe20cad86f6b5c831232ef9a1/docs/research/162-local-fixture-bounds.md) uses the same biased quadratic reference to derive tighter field and derivative bounds on the selected position ball, including across spline cell boundaries. Those local bounds support the longer exact-real trajectory certificate; they do not broaden its asset or machine-arithmetic scope.
+
 ## Ownership and references
 
 - [#167 — Map and GeometryProvider error budgets](https://github.com/rhythmatician/FractalSync/issues/167): common error aggregation and adaptive query/refinement decisions.
