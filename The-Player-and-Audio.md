@@ -16,6 +16,12 @@ Intrinsic speed is $u=\sqrt{2K}$. When speed and geometry support it, the trajec
 
 A phase-harmonic statistic comparing audio and actual-path transported visual modes is a research hypothesis about musical fit. The covariant-statistics result shows why another identical connection correction would be redundant and why arbitrary pairwise transport or cross-epoch pooling can be invalid. This is a mathematical implementation constraint, not proof of perceptual alignment. See [#124](https://github.com/rhythmatician/FractalSync/issues/124), [#126](https://github.com/rhythmatician/FractalSync/issues/126), [#170](https://github.com/rhythmatician/FractalSync/issues/170) and [#128](https://github.com/rhythmatician/FractalSync/issues/128).
 
+## Comparing gestures along a trajectory
+
+For one specified trajectory and one valid gesture epoch, the research shows that the proposed transport-aware phase-harmonic statistic equals the ordinary statistic of the existing parallel-transported phasor. It is therefore not a separate ablation. Arbitrary pairwise geodesic transport can instead produce an invalid similarity matrix: the research gives cases where a supposed squared coherence becomes negative. Independently chosen phases at epoch starts also make a pooled cross-epoch phase moment unidentifiable without an alignment rule.
+
+These conclusions do not establish that the resulting statistic measures musical fit. The note separates conventional proofs, numerical examples, and the subset checked in Lean; it also identifies prior work for the phase-harmonic bound. See [covariant phase harmonics](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/163-covariant-phase-harmonics.md) and the proposed [audiovisual fit probe](https://github.com/rhythmatician/FractalSync/issues/126).
+
 ## Learning and validation
 
 The navigation-first separation is drive, navigate, then choreograph ([#138](https://github.com/rhythmatician/FractalSync/issues/138)). It prevents initial policy training from conflating controllability, cartography and music interpretation. Offline teachers may supply structural readiness or affect targets, but their future-aware outputs must not be live observations. Reward and auxiliary-head proposals require downstream behavioral evidence; a well-conditioned mathematical metric or a statistically correct coherence measure is not sufficient for human-perceived fit.

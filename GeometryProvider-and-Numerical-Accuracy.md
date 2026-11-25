@@ -34,6 +34,12 @@ The checked reference adapter bounds value, gradient and Hessian errors under ac
 
 For the experimental profile, preserve immutable asset identity and finite available support throughout a replay. Separate proven numerical certificates, empirical estimates and unavailable evidence. Do not use merely estimated accuracy to authorize hard pruning or skip unsupported queries.
 
+## What normalized observations preserve
+
+For an ideal 1-Lipschitz distance field $D$ and positive query scale $h$, the normalized field $M(u)=[D(x+hu)-D(x)]/h$ is zero at the anchor and varies by at most the distance between window coordinates. This bound does not automatically apply to an approximation returned by a GeometryProvider.
+
+The draft's Lean-checked results give a quadratic local approximation error when the actual differential has the stated bound on the full query segment. They also bound the effect of provider value errors and a recomputed ruler, provided the necessary error certificates hold. These are conditional mathematical contracts, not certificates that the current raster, floating-point evaluation, gradient, or Hessian meets them. A finite sampled window alone cannot universally certify the topology of the underlying Shore. See the [normalized-field analysis](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-normalized-distance-fields.md) and [provider stencil certificates](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-provider-stencil-certificates.md).
+
 ## Ownership and references
 
 - [#167 — Map and GeometryProvider error budgets](https://github.com/rhythmatician/FractalSync/issues/167): common error aggregation and adaptive query/refinement decisions.

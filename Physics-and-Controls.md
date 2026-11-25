@@ -27,6 +27,12 @@ The Controls wrapper's impulse is applied at the updated configuration with its 
 
 The current draft research proves finite accumulated energy budgets, and autonomous trajectory-error/domain envelopes with continuous interpolation convergence under explicit shrinking-error hypotheses. Newer results derive actual regional constants and positive local horizons for the operational metric under coefficient and force hypotheses. These do not supply executable IEEE error bounds or convergence for time-dependent Controls and impulses as a complete hybrid system. Treat reference solutions, velocity margins, finite asset halo and numerical evidence as separate obligations.
 
+## What the trajectory certificate covers
+
+The draft research constructs a local autonomous reference trajectory for a finite stored field under explicit bounds on coefficients, the positive floor, force, and clearance from the field's physical halo. Under its stated residual and step-count budgets, it bounds the error of the continuous interpolated numerical trajectory and keeps the queries within the certified region. As the relevant budgets shrink, the bound yields convergence on the specified interval.
+
+This is an exact-real, conditional result. It does not establish the actual machine arithmetic, sample masks, force or residual bounds, ideal distance-field fidelity, or behavior under impulses and time-dependent Controls. Those need their own evidence before applying the result to the running Player. See the [operational trajectory certificate](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-operational-trajectory-certificates.md) and its [Lean module](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/formal/FractalSync/OperationalTrajectoryCertificate.lean).
+
 ## Steering and visual frames
 
 Covariant steering describes intentional rotation relative to the transported local metric frame, not raw coordinate angle. The existing world-aligned Controls action contract does not require a persistent heading. Consumers that need persistent frames (visual gestures, probe, camera) should share one Rust transport primitive. An endpoint-normalized covariant Euler candidate has checked norm preservation and first-order consistency; a scalar connection-angle method is a candidate for comparison. Angular error and path/epoch validity remain application tests ([#179](https://github.com/rhythmatician/FractalSync/issues/179)).
