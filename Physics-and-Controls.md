@@ -1,0 +1,40 @@
+# Physics and Controls
+
+Physics consumes Controls and the local geometry; it does not interpret audio. The Player supplies musically motivated actions. This separation is important for deterministic replay and training/live parity.
+
+## Mechanical quantities
+
+For the adopted metric $G$, coordinate velocity $v$ maps to momentum $p=Gv$. Conservative potential gradients and explicit control/drag covectors are converted to acceleration by $G^{-1}$. The connection contributes the coordinate correction required by the changing metric. At fixed configuration, an impulse changes momentum by its covector $J$.
+
+The smooth continuous ledger is $\dot E=v^\mathsf{T}Q$ for $E=K+U$, with nonconservative forces only in $Q$. Positive-semidefinite drag cannot add energy in this exact model. An impulse has a separate signed energy contribution. The ledger must account for all active potential terms rather than treating numerical drift as physical work.
+
+## Ordered numerical step
+
+The analyzed baseline updates velocity then position:
+
+$$
+v_1=v+hA,\qquad c_1=c+hv_1.
+$$
+
+The Controls wrapper's impulse is applied at the updated configuration with its metric. The canonical analysis clock uses 1024 samples at 48 kHz; internal substeps must not create new Player decisions, audio lookahead or extra impulse events. See [Controls/Physics integration Feature #178](https://github.com/rhythmatician/FractalSync/issues/178) and [work-energy ledger #166](https://github.com/rhythmatician/FractalSync/issues/166).
+
+## Two different error certificates
+
+| Certificate | What it measures | What it cannot establish alone |
+| --- | --- | --- |
+| Energy/work residual | Expected difference between energy change and accounted work along an accepted history. | Accuracy of position/velocity or an ODE solution. |
+| Trajectory error | Difference from a specified actual reference ODE, under regional regularity and evaluation/storage error contracts. | Musical fit, true Shore fidelity, or full hybrid-control correctness. |
+
+The current draft research proves finite accumulated energy budgets, and autonomous trajectory-error/domain envelopes with continuous interpolation convergence under explicit shrinking-error hypotheses. Newer results derive actual regional constants and positive local horizons for the operational metric under coefficient and force hypotheses. These do not supply executable IEEE error bounds or convergence for time-dependent Controls and impulses as a complete hybrid system. Treat reference solutions, velocity margins, finite asset halo and numerical evidence as separate obligations.
+
+## Steering and visual frames
+
+Covariant steering describes intentional rotation relative to the transported local metric frame, not raw coordinate angle. The existing world-aligned Controls action contract does not require a persistent heading. Consumers that need persistent frames (visual gestures, probe, camera) should share one Rust transport primitive. An endpoint-normalized covariant Euler candidate has checked norm preservation and first-order consistency; a scalar connection-angle method is a candidate for comparison. Angular error and path/epoch validity remain application tests ([#179](https://github.com/rhythmatician/FractalSync/issues/179)).
+
+## Source references
+
+- [Canonical equations](https://github.com/rhythmatician/FractalSync/blob/main/docs/equations.md), [manifold Physics validation](https://github.com/rhythmatician/FractalSync/issues/120), [Rust-first ADR](https://github.com/rhythmatician/FractalSync/blob/main/docs/adr/0001-rust-first-parity.md)
+- [Accumulated dynamics and steering](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-accumulated-dynamics.md), [trajectory error](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-trajectory-error.md), [local trajectories](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-local-trajectories.md)
+- [Explicit mechanical bounds](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-operational-mechanical-bounds.md), [operational trajectory certificates](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-operational-trajectory-certificates.md)
+
+The research references are pinned draft sources. See [[Research Results]] for proof and application status.

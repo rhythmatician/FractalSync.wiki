@@ -1,0 +1,25 @@
+**FractalSync**
+
+- [[Home]]
+- [[Project Overview]]
+- [[Glossary]]
+
+**Geometry and mechanics**
+
+- [[Mathematical Foundations]]
+- [[Intrinsic Geometry and Navigation]]
+- [[Physics and Controls]]
+- [[GeometryProvider and Numerical Accuracy]]
+
+**Music and learning**
+
+- [[The Player and Audio]]
+
+**Research and development**
+
+- [[Research Results]]
+- [[Development and Documentation]]
+
+---
+
+[Repository](https://github.com/rhythmatician/FractalSync) · [Issues](https://github.com/rhythmatician/FractalSync/issues) · [Pull requests](https://github.com/rhythmatician/FractalSync/pulls)

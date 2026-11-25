@@ -1,0 +1,44 @@
+# GeometryProvider and Numerical Accuracy
+
+[ADR 0004](https://github.com/rhythmatician/FractalSync/blob/main/docs/adr/0004-scale-aware-mandelbrot-geometry-provider.md) specifies the destination geometry contract: Physics receives one coherent local value/gradient/Hessian jet with resolution, validity and provenance. Downstream ruler and metric derivatives are analytic consequences of that jet. The fixed raster is a migration bridge, not the intended deep-scale representation.
+
+## Different representations, different evidence
+
+| Representation | Role and evidence |
+| --- | --- |
+| Ideal signed distance | Mathematical reference to the actual Shore. Smooth derivative statements apply only where their hypotheses hold. |
+| Raster bridge | Finite-resolution sampled field, with numerical stencil accuracy and validity obligations. |
+| Experimental operational field | Immutable prepared coefficient asset, evaluated as a coherent quintic tensor field. Its actual jets describe that field. The experimental profile is not automatically approved as a production or true-distance authority. |
+| Player-facing Map | Scale-relative local samples and optional residuals. Shares geometry evidence where justified but does not own Physics derivatives. |
+
+[Issue #145](https://github.com/rhythmatician/FractalSync/issues/145) owns destination provider work; [PR #148](https://github.com/rhythmatician/FractalSync/pull/148) is the experimental prototype and has separate retention, reference-fidelity and adoption gates. [#108](https://github.com/rhythmatician/FractalSync/issues/108) owns Player-facing observation design.
+
+## Exact operational field and numerical correspondence
+
+The draft proof package now identifies the literal mathematical floor-selected quintic tensor evaluator and proves global $C^4$ for a coherent coefficient lattice, including cell edges and vertices. Actual first and second derivatives agree with its selected jets. Mathematical full-halo addresses and finite-lattice extension independence are checked. A bounded lattice supplies explicit value, differential and Hessian query stability, including cross-cell queries. None of these statements proves global $C^5$, coherent joins of unrelated patches, machine index correctness, asset/mask coverage or floating-point accuracy.
+
+For raw quadratic samples $Q$, the polynomial has the exact value bias $h_f^2\operatorname{tr}(H_Q)/4$, while reproducing the gradient and Hessian. Here $h_f$ is physical field spacing, not Physics timestep. This demonstrates why a coherent derivative implementation does not by itself certify distance or realm fidelity.
+
+## Error budget chain
+
+```text
+Stored samples and asset identity
+  -> selected polynomial and actual derivatives
+  -> sample/reference, query and arithmetic error certificates
+  -> coherent ruler, metric and connection bounds
+  -> force/acceleration discrepancy and regional constants
+  -> accepted trajectory and energy evidence
+```
+
+The checked reference adapter bounds value, gradient and Hessian errors under actual local reference derivatives, Hessian variation and selected-node sample accuracy. It retains the raw-sample bias and adds explicit query-displacement and reported-result errors. Later operational bounds propagate literal coefficient magnitudes into ruler, gradient, Hessian and acceleration norm/Lipschitz constants on a specified phase region. Force and machine correspondence remain premises. The exact-real field's smoothness does not manufacture a reference-distance or IEEE certificate.
+
+For the experimental profile, preserve immutable asset identity and finite available support throughout a replay. Separate proven numerical certificates, empirical estimates and unavailable evidence. Do not use merely estimated accuracy to authorize hard pruning or skip unsupported queries.
+
+## Ownership and references
+
+- [#167 — Map and GeometryProvider error budgets](https://github.com/rhythmatician/FractalSync/issues/167): common error aggregation and adaptive query/refinement decisions.
+- [#181 — operational-provider correspondence](https://github.com/rhythmatician/FractalSync/issues/181): concrete asset, selection, arithmetic and reference evidence.
+- [#178 — error-aware integration](https://github.com/rhythmatician/FractalSync/issues/178): use supported acceleration, region and state-error certificates.
+- [Global evaluator](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-global-operational-field.md), [reference fidelity](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-operational-reference-fidelity.md), [finite asset halo](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/162-operational-halo.md), [ruler bounds](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-operational-ruler-bounds.md).
+
+See [[Research Results]] for precise proof status and [[Physics and Controls]] for consumer semantics.
