@@ -1,46 +1,96 @@
 # Artistic Vision and Design Philosophy
 
-FractalSync is a live visual instrument for music. Its aim is to create a performance that helps an audience notice relationships in a song they might otherwise miss: a phrase answering another phrase, a tension building beneath a steady pulse, or a change in color and weight across a section. The visuals should be compelling on their own and more meaningful because they are experienced with this particular music.
+FractalSync is an experiment in discovering a visual language for music. The Mandelbrot set supplies its vocabulary, physics supplies its grammar, and the Player explores what can be expressed through it. The aim is a live performance that lets an audience experience music more deeply, including relationships they may feel without consciously recognizing.
 
-This page describes the artistic goal. [[Mathematical Foundations]] describes the geometry and mechanics that make the instrument possible. A correct model can support the vision, but correctness alone cannot establish that a performance communicates it.
+The project explores whether the recursive, multiscale organization of music can find a visual counterpart in fractal geometry. The Mandelbrot set is a space of possible forms; Julia sets reveal the consequences of moving through it. Their relationship to musical structure is a motivating hypothesis, not an established correspondence. The intended experience is immersive, psychedelic, organic, and continuous: a mathematical world brought to life through performance.
 
-## Four levels of artistic success
+The imagery should be worth experiencing even without music. A coherent mathematical world, compelling generative visual art, and musical revelation are three ambitions that support each other. Musical intelligence should elevate a medium that already has aesthetic power.
 
-These levels describe a direction, not a score that every moment must maximize.
+[[Mathematical Foundations]] describes the geometry and mechanics of the instrument. This page describes the artistic possibilities those choices should make available and how we judge the result.
 
-1. **Reactive.** The image changes in response to the music. A loud sound produces a visible response, but the relationship may be immediate and predictable.
-2. **Coherent.** Responses belong to a consistent visual world. Motion and form develop with continuity, and changes feel related to the music rather than arbitrary.
-3. **Expressive.** The performance makes choices about emphasis, contrast, timing, and restraint. It can follow a musical gesture or answer it, giving different passages distinct character.
-4. **Revelatory.** The performance brings a musical relationship into focus. A viewer may hear a passage differently because the visual has made its structure, tension, or emotional movement perceptible.
+## An instrument and its performer
 
-Reactivity is a starting point, not a guarantee of revelation. A quiet, nearly still image can be more expressive than constant motion when it gives the music room to breathe.
+The fractal renderer provides the medium. Physics defines the instrument: a world with continuity, resistance, and consequences. Controls give the performer a vocabulary for acting within that world. The Player is the musician who learns to perform with it.
 
-## The instrument and the musician
+These distinctions matter artistically. A gesture can develop through the character of the instrument rather than through a fixed mapping from a sound to an effect. The same musical event can invite different responses depending on what came before, and a visual action can continue to have consequences after its initiating gesture.
 
-Physics defines the instrument: a world with its own possibilities, resistance, continuity, and consequences. The Player is the musician who learns to perform through it. A musician does not need to specify every vibration of a string; likewise, the Player should be able to make meaningful gestures whose results arise from the character of the instrument.
+The instrument should have expressive potential beyond its designer's imagination. A human or learned performer might discover a technique that contradicts our intuition about how it ought to be played. If that technique makes a meaningful contribution to the music, its discovery is a success. The design should make the instrument coherent enough to learn and open enough to surprise us.
 
-This distinction gives the performance a recognizable identity without prescribing a single performance for every song. The instrument should be consistent enough to learn, yet rich enough to reward exploration.
+The instrument itself should be satisfying to play. A person exploring it without music should be able to find interesting forms, intentionally produce transformations, develop techniques, and grow through practice. Mathematical coherence alone does not guarantee playability: an instrument that is hard to control or offers too little perceptible variation may constrain even a capable Player. The aim is to create conditions for performance, not to enumerate every acceptable performance in advance.
 
-## Independence in service of the music
+## From response to revelation
 
-Visual timing need not mirror every beat or accent. A counter-rhythm can reveal a relationship that literal synchronization would obscure. Restraint can prepare an accent; a sustained gesture can carry tension across a pause; a release can arrive after the sound that made it meaningful.
+Four levels describe a direction for artistic growth, not a score that every moment must maximize:
 
-Anticipation is an artistic possibility, not permission to assume knowledge of future live audio. A performer may prepare for a likely development based on what has already been heard, and may be surprised. The measure is whether the visual choice deepens the experience of the music, not whether every visual event lines up with a sound.
+1. **Reactive:** the image changes in response to the music.
+2. **Coherent:** changes belong to a consistent visual world and relate to the music over time.
+3. **Expressive:** the performance makes choices about emphasis, timing, contrast, and restraint.
+4. **Revelatory:** the performance makes a musical relationship newly perceptible, enriching the audience's understanding of the music itself.
 
-## Composition over a whole performance
+## Revelation
 
-The Player should be able to develop ideas over time. A visual motif might appear briefly, return in a changed form, or gain significance through repetition. Contrast can distinguish sections; a passage of restraint can make a later expansion feel earned. Resolution need not mean returning to the starting image, but the performance should be able to give an ending a sense of arrival.
+Revelation deserves the most attention because it is the ambition that gives the other levels their purpose. Imagine a listener enjoying a Tool passage with a five-against-seven polymeter without consciously separating its cycles. Two interacting visual cycles might make their evolving relationship perceptible without requiring the listener to count or know music theory. The listener might then hear the passage differently, even after the image has changed.
 
-These are artistic possibilities, not a fixed template. Different music may call for repetition without resolution, abrupt interruption, gradual change, or an unresolved ending. The goal is a relationship across the performance that a viewer can experience, rather than a succession of unrelated reactions.
+This is an aspiration, not a claim that any particular visual mapping will achieve it. FractalSync can explore a kind of translation between senses: preserving relationships in music while expressing them in a different medium. A literal copy of the audio is not required, and a visually spectacular response is not automatically revealing.
 
-## Human perception is the authority
+Revelation can make a passage more emotionally compelling, its internal organization more perceptible, or both. It need not be intellectual or explicit: an audience may feel a relationship more deeply without being able to say exactly what it has understood. The goal is art, not a music-theory lesson.
 
-Mathematical correctness tells us whether the instrument behaves according to its specification. Measurements, training rewards, and repeatable experiments help us investigate whether a Player is learning useful behavior. None of these alone decides whether a performance is moving, coherent, or revealing.
+## Expressive dynamic range
 
-People listening and watching are the ultimate judges of artistic success. Evaluation should make room for different listeners and interpretations, and should compare performances with the music in context. A metric that improves while the experience becomes less compelling is a reason to question the metric or its use.
+An instrument needs contrast. Both ends of each range, and the space between them, should be artistically useful:
 
-## Room for emergent technique
+| Dimension | Expressive range |
+| --- | --- |
+| Motion | Stillness to turbulence |
+| Morphology | Simplicity to intricacy |
+| Composition | Spaciousness to density |
+| Scale | Monumental forms to microscopic detail |
+| Color | Subdued to vivid |
+| Synchronization | Independence to entrainment |
+| Development | Stability to transformation |
+| Transformation | Subtle evolution to radical change |
+| Expectation | Predictability to surprise |
 
-The instrument should support expressive techniques its designers did not explicitly anticipate. A learned Player or human performer may discover a gesture, contrast, or way of developing a motif that was never listed as a desired behavior. Such discoveries are valuable when they serve the music and can be perceived as meaningful, even if they do not resemble the examples used during design.
+A quiet, nearly stationary Julia set can be as appropriate as a dramatic transformation. Sustained restraint gives a climax room to matter. The objective is not to maximize motion, complexity, or synchronization, but to make their use meaningful in context.
 
-Design rules should preserve a learnable, coherent instrument while leaving room for those discoveries. The aim is to create conditions for performance, not to enumerate every acceptable performance in advance.
+## Musicality and expressive autonomy
+
+The Player should have enough autonomy to feel like another performer participating in the music. It should be free to discover how to:
+
+- Maintain a visual gesture through changes in the music.
+- Prepare for a transition, or be surprised by one.
+- Establish a rhythmic relationship and later break it.
+- Return to an earlier motif in a transformed form.
+- Accumulate tension without immediately expressing it.
+- Choose which musical relationships to emphasize and which to leave implicit.
+
+Counter-rhythms, delayed responses, and moments of stillness can reveal more than constant synchronization. Anticipation is an artistic possibility based on what the performer has already heard, not an assumption that future live audio is available. An autonomous choice succeeds when it serves the musical experience, not merely because it differs from the sound.
+
+## Composition across a performance
+
+Visual ideas should be able to develop over an entire performance. A motif may appear briefly, recur in a new form, contrast with another idea, or gain meaning through repetition. A passage of restraint can prepare a later expansion; a sense of arrival can give an ending weight.
+
+These possibilities do not prescribe a single narrative. Some music may call for abrupt interruption, repetition without resolution, or an unresolved ending. The aim is to make relationships across time perceptible rather than reduce a performance to unrelated reactions.
+
+## What determines success
+
+The project's methods support one another, but they answer different questions:
+
+| Layer | Role |
+| --- | --- |
+| Human experience | Determines whether the performance succeeds artistically. |
+| Perceptual research | Investigates what contributes to that experience. |
+| Machine learning | Explores and discovers expressive behavior. |
+| Mathematics and physics | Establish a coherent space of possibilities. |
+
+No lower layer should redefine success at a higher one. A mathematically beautiful construction that produces boring visuals is insufficient. A reward that rises while choreography becomes less compelling is a reason to question the reward or how it is used. Correctness, measurements, and repeatable experiments are necessary tools, but people listening and watching remain the ultimate authority on artistic experience. Different listeners may find different relationships meaningful.
+
+## Preserve the mystery
+
+The audience should experience a performance, not a demonstration of its mechanism. They should not immediately see a kick drum controlling one effect and a guitar controlling another, or recognize a succession of presets showing off technical capabilities. Ideally, the imagery sometimes leaves them wondering how it could be generated live.
+
+The machinery can be rigorous, deterministic, measurable, and explainable. The experience can still hold ambiguity, surprise, depth, and mystery. Explanation belongs wherever it helps a listener or performer; it need not be imposed on every moment of the show.
+
+## Research and evaluation
+
+This page states the artistic direction rather than prescribing experiments. Work on the instrument's perceptual geometry and playability belongs in [#186](https://github.com/rhythmatician/FractalSync/issues/186); research into revelatory choreography and artistic evaluation belongs in [#187](https://github.com/rhythmatician/FractalSync/issues/187).
