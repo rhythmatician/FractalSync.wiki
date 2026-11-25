@@ -14,6 +14,21 @@ $$
 
 The closed form and nearest-point-segment attainment hold for the ideal unrestricted geometry. A restricted provider domain may exclude the attaining segment. A numerical distance query and floating evaluation require their own correspondence. The radial profile is useful for [#168](https://github.com/rhythmatician/FractalSync/issues/168), not a replacement for a general planner.
 
+### Why a straight path reaches the Shore optimally
+
+This result answers a special question: how far is a point from the Shore itself? It does not say that a straight line is the shortest path between arbitrary points. The metric changes with position, and leaving the Shore can even shorten some routes between points on it.
+
+**Theorem.** Let $S$ be a nonempty closed subset of finite-dimensional Euclidean space, let $\epsilon>0$ and let $a$ be real. Among unrestricted [absolutely continuous paths](https://en.wikipedia.org/wiki/Absolute_continuity) from $x$ to $S$, the least intrinsic length is $F_{\epsilon,a}(d(x))$. A straight segment to any nearest point of $S$ attains it. Neither convexity of $S$ nor uniqueness of the nearest point is required.
+
+**Proof idea.** Write $r(t)=d(\gamma(t),S)$ for the ordinary distance to the Shore along a path $\gamma$. Distance to a set is [1-Lipschitz](https://en.wikipedia.org/wiki/Lipschitz_continuity): it cannot change faster than the point travels. Consequently $|r'(t)|\leq\|\gamma'(t)\|$ almost everywhere. For the graph metric, its intrinsic speed $\ell(t)$ therefore obeys
+
+$$
+\ell(t)^2-\bigl(F'_{\epsilon,a}(r(t))\,r'(t)\bigr)^2
+=\frac{\|\gamma'(t)\|^2-r'(t)^2}{r(t)^2+\epsilon^2}\geq0.
+$$
+
+Integrating gives $L(\gamma)\geq|F_{\epsilon,a}(r(1))-F_{\epsilon,a}(r(0))|=F_{\epsilon,a}(d(x))$. For a nearest point $p\in S$, the segment from $p$ to $x$ has distance to $S$ equal to its distance from $p$ at every point. Along that segment the inequality is an equality, so the lower bound is attained. The [formal research note](https://github.com/rhythmatician/FractalSync/blob/23d7624038e5616fe20cad86f6b5c831232ef9a1/docs/research/160-absolute-continuous-paths.md) gives the precise chain-rule and integration hypotheses.
+
 ## Arbitrary targets
 
 The actual pairwise metric satisfies the displacement lower bound

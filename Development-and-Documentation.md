@@ -16,6 +16,12 @@ The wiki is the reader-oriented entry point. Keep executable contracts and evide
 
 The wiki can explain an established rule, but it cannot change an ADR, promote a candidate to canonical authority, close a Feature, or certify a runtime implementation by editorial changes alone.
 
+## Writing about mathematics
+
+Write for a reader following an argument, not just an inventory of results. Introduce the question and its significance, define the objects, state useful theorems with their hypotheses, and explain consequences and limitations. Use examples and a few illuminating proofs; most theorems can link to their full proofs in the research notes or Lean package. Distinguish mathematical proof from numerical and empirical evidence.
+
+Link to Wikipedia or other reliable references for established background rather than recreating an entire textbook. Explain what those ideas mean in FractalSync, cite project-specific sources at an exact revision, and avoid implying that a familiar result is a new discovery merely because the project formalized it.
+
 ## Status conventions
 
 When summarizing a result, identify its actual evidence:

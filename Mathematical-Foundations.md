@@ -21,6 +21,8 @@ $$
 
 The first factor measures coordinate displacements relative to the local ruler; the rank-one correction accounts for ruler changes. The corresponding ambient upper-half-space metric is hyperbolic, but the induced two-dimensional graph generally has variable Gaussian curvature.
 
+A [Riemannian metric](https://en.wikipedia.org/wiki/Riemannian_manifold#Riemannian_metrics_and_Riemannian_manifolds) supplies a local way to measure lengths and angles; a [metric-space distance](https://en.wikipedia.org/wiki/Metric_space) compares points. The distinction matters here: $G$ measures a small displacement at one point, while intrinsic distance is obtained from lengths of paths between points. See [[Intrinsic Geometry and Navigation]] for an example and a proof. Smooth Riemannian terminology applies where the required regularity holds.
+
 The positive floor makes the local ruler finite at Shore. It is a physical model parameter: it sets the minimum scale and crossing geometry. It does **not** make an arbitrary distance field globally smooth at medial axes or cut loci. The distinction between ideal distance and represented field is central to [[GeometryProvider and Numerical Accuracy]].
 
 ## Mechanics
