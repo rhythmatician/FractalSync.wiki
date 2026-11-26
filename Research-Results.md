@@ -1,11 +1,16 @@
 # Research Results
 
-This page tracks FractalSync’s mathematical proofs, numerical experiments, runtime diagnostics, and audiovisual research. The results below cover the geometry and Physics of Shore crossings, navigation, Julia sensitivity, and early music and playback studies.
+FractalSync’s research asks how the geometry of fractals can become a playable visual instrument for music. The aim is to understand which motions a performer or Player can reliably produce, what those motions reveal in the Julia image, and when they help an audience notice or feel a musical relationship.
 
-## Scope and verification
+- **Geometry and motion.** Which rulers and paths make movement across scales predictable? What can a performer reach, hold, reverse, or repeat under the actual Controls?
+- **Numerics and rendering.** Where do the geometry provider, integrator, and renderer preserve those properties? Where do approximation, resolution, or latency change the result?
+- **Musical expression.** Which gestures help listeners notice rhythm, phrasing, tension, or return? When does independent or contrasting motion serve the music better than close synchronization?
 
-- PR #164 established the shared Lean package. This index includes subsequent merged research through PR #211. [Foundation PR](https://github.com/rhythmatician/FractalSync/pull/164), [latest reviewed revision](https://github.com/rhythmatician/FractalSync/commit/67b887d136bcedcaf6f2ea3198496d3338f29536)
-- At that revision, Lean 4.24.0 checked 1,813 theorem and lemma declarations across 155 result modules and 14 support modules. The transitive axiom audit covered 3,996 declarations. The statements specify the assumptions needed for each proof. Compiled provider accuracy, numerical behavior, and perceptual outcomes are evaluated in the studies below. [Formal inventory](https://github.com/rhythmatician/FractalSync/blob/main/formal/README.md), [research notes and reproduction commands](https://github.com/rhythmatician/FractalSync/blob/main/docs/research/README.md)
+The studies record where an idea has been proved under stated assumptions, where it has been measured in the instrument, and where it still needs performer or listener evidence. Those distinctions guide decisions about what belongs in Physics, Controls, Player training, and presentation.
+
+## Research records
+
+The repository holds the formal statements, verification counts, and reproduction commands. PR #164 introduced the shared Lean package. The research recorded here extends through PR #211. [Formal inventory](https://github.com/rhythmatician/FractalSync/blob/main/formal/README.md), [research notes](https://github.com/rhythmatician/FractalSync/blob/main/docs/research/README.md), [founding proof PR](https://github.com/rhythmatician/FractalSync/pull/164), [reviewed revision](https://github.com/rhythmatician/FractalSync/commit/67b887d136bcedcaf6f2ea3198496d3338f29536)
 
 ## Established mathematical results
 
