@@ -41,6 +41,13 @@ These three studies are available for review in [PR #194](https://github.com/rhy
 - **Conformal main-cardioid ruler.** The ratio to true Shore distance approaches one at smooth boundary points and two on the real-axis approach to the cusp. Lean checks the finite distance bracket and exact cusp-axis identity. [Cardioid study](https://github.com/rhythmatician/FractalSync/blob/b3eb3ae0b68c96f2d70e71b97c96c9ef7cd738e7/docs/research/184-main-cardioid-ruler.md)
 - **Fixed orbit-trap steering.** Lean checks unit conformal speed, level-set tangency, and the three critical points of the second-iterate point trap. The constant-metric experiment observed angular sensitivity growing approximately as $1/r$ near each critical point. [Steering study](https://github.com/rhythmatician/FractalSync/blob/b3eb3ae0b68c96f2d70e71b97c96c9ef7cd738e7/docs/research/185-orbit-trap-steering.md)
 
+## Conformal floor and steering confidence
+
+This follow-up builds on PR #194. Lean 4.24.0 checked 15 additional theorems and lemmas in [the verified revision](https://github.com/rhythmatician/FractalSync/commit/b08642c8d3b1fca88e87d04df3ed9face9b142e7).
+
+- **Quadratic ruler floor.** The floored conformal metric approaches curvature $+1$ at smooth main-cardioid boundary points. Its cusp limits range from $1$ to $7$, which rules out a positive $C^2$ extension there. Lean checks the log-floor derivatives and curvature correction. The boundary limits follow from the explicit multiplier formulas. [Curvature study](https://github.com/rhythmatician/FractalSync/blob/b08642c8d3b1fca88e87d04df3ed9face9b142e7/docs/research/184-conformal-floor-curvature.md)
+- **Orbit-trap steering confidence.** Lean proves a sharp angle test from a supplied gradient error bound, using squared norms and a strict regularity check. The fixed-trap study also derives position-error estimates and a binary64 evaluation budget. [Steering confidence study](https://github.com/rhythmatician/FractalSync/blob/b08642c8d3b1fca88e87d04df3ed9face9b142e7/docs/research/185-steering-confidence.md)
+
 ## Research and empirical evidence still needed
 
 | Question | Current distinction | Source / next work |
