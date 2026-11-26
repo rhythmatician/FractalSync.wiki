@@ -48,6 +48,13 @@ This follow-up builds on PR #194. Lean 4.24.0 checked 15 additional theorems and
 - **Quadratic ruler floor.** The floored conformal metric approaches curvature $+1$ at smooth main-cardioid boundary points. Its cusp limits range from $1$ to $7$, which rules out a positive $C^2$ extension there. Lean checks the log-floor derivatives and curvature correction. The boundary limits follow from the explicit multiplier formulas. [Curvature study](https://github.com/rhythmatician/FractalSync/blob/b08642c8d3b1fca88e87d04df3ed9face9b142e7/docs/research/184-conformal-floor-curvature.md)
 - **Orbit-trap steering confidence.** Lean proves a sharp angle test from a supplied gradient error bound, using squared norms and a strict regularity check. The fixed-trap study also derives position-error estimates and a binary64 evaluation budget. [Steering confidence study](https://github.com/rhythmatician/FractalSync/blob/b08642c8d3b1fca88e87d04df3ed9face9b142e7/docs/research/185-steering-confidence.md)
 
+## Quartic ruler floor and finite-step drift
+
+Lean 4.24.0 checked 18 additional theorems and lemmas in [the verified revision](https://github.com/rhythmatician/FractalSync/commit/61bd45437ce6b9820d212e17652b566b65b2e7f6).
+
+- **Quartic ruler floor.** Extending the fourth power of the main-cardioid ruler by zero gives a positive $C^2$ conformal metric through the cusp for each fixed positive floor. Curvature tends to zero at the boundary, with positive curvature still possible inside. Lean checks the log-floor derivatives and curvature bounds. The extension follows from the derivative estimates in the note. [Quartic ruler study](https://github.com/rhythmatician/FractalSync/blob/61bd45437ce6b9820d212e17652b566b65b2e7f6/docs/research/184-quartic-ruler-floor.md)
+- **Finite-step trap drift.** Lean checks the exact increment of $F(c)=|c^2+c|^2$ and a cumulative bound for each path prefix. Smaller steps reduce the discretization term. A persistent gradient bias contributes in proportion to path length. The numerical example and proofs concern the fixed trap. [Trap drift study](https://github.com/rhythmatician/FractalSync/blob/61bd45437ce6b9820d212e17652b566b65b2e7f6/docs/research/185-finite-step-trap-drift.md)
+
 ## Research and empirical evidence still needed
 
 | Question | Current distinction | Source / next work |
