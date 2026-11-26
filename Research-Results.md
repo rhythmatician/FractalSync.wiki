@@ -55,6 +55,13 @@ Lean 4.24.0 checked 18 additional theorems and lemmas in [the verified revision]
 - **Quartic ruler floor.** Extending the fourth power of the main-cardioid ruler by zero gives a positive $C^2$ conformal metric through the cusp for each fixed positive floor. Curvature tends to zero at the boundary, with positive curvature still possible inside. Lean checks the log-floor derivatives and curvature bounds. The extension follows from the derivative estimates in the note. [Quartic ruler study](https://github.com/rhythmatician/FractalSync/blob/61bd45437ce6b9820d212e17652b566b65b2e7f6/docs/research/184-quartic-ruler-floor.md)
 - **Finite-step trap drift.** Lean checks the exact increment of $F(c)=|c^2+c|^2$ and a cumulative bound for each path prefix. Smaller steps reduce the discretization term. A persistent gradient bias contributes in proportion to path length. The numerical example and proofs concern the fixed trap. [Trap drift study](https://github.com/rhythmatician/FractalSync/blob/61bd45437ce6b9820d212e17652b566b65b2e7f6/docs/research/185-finite-step-trap-drift.md)
 
+## Period-two attachment and exact trap contours
+
+Lean 4.24.0 checked 28 added theorems and lemmas in [the verified revision](https://github.com/rhythmatician/FractalSync/commit/00fd5724e57b7c6fcf68d50ff98f7e55fd7f680c).
+
+- **Period-two attachment.** The bulb ruler is $d-2d^2$, where $d$ is the distance to the Shore from inside the bulb. Two smooth signed rulers and a positive quartic floor give a local $C^2$ conformal metric through the attachment. For horizontal crossings at height $y$, the gap opens as $(11/4)y^2$ to leading order, so offsets of order $\sqrt{\varepsilon}$ affect the crossing length at floor $\varepsilon$. The calculation uses a local fixture for these two components. [Period-two study](https://github.com/rhythmatician/FractalSync/blob/00fd5724e57b7c6fcf68d50ff98f7e55fd7f680c/docs/research/184-period-two-attachment.md)
+- **Exact point-trap contours.** Lean verifies that the anchored square-root lift preserves the trap level and has the stated tangent derivative and conformal speed. The winding calculation gives two phase turns for one loop on the outer contour. A binary64 benchmark at 512 steps measured drift of about $5.2\times10^{-17}$ for the lift and $2.1\times10^{-3}$ for Euler under equal phase increments. [Exact contour study](https://github.com/rhythmatician/FractalSync/blob/00fd5724e57b7c6fcf68d50ff98f7e55fd7f680c/docs/research/185-exact-trap-contours.md)
+
 ## Research and empirical evidence still needed
 
 | Question | Current distinction | Source / next work |
