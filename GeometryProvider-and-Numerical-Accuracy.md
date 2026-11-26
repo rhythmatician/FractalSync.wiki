@@ -48,6 +48,10 @@ These bounds concern this mathematical fixture, not a production distance asset.
 
 The later [local fixture analysis](https://github.com/rhythmatician/FractalSync/blob/23d7624038e5616fe20cad86f6b5c831232ef9a1/docs/research/162-local-fixture-bounds.md) uses the same biased quadratic reference to derive tighter field and derivative bounds on the selected position ball, including across spline cell boundaries. Those local bounds support the longer exact-real trajectory certificate; they do not broaden its asset or machine-arithmetic scope.
 
+## Exterior ruler derivative research
+
+The conformal ruler has a research certificate for escape-tail derivatives on a common parameter disk. The examples compare value, gradient, and Hessian stopping thresholds. See [the exterior jet study](Research-Results#shore-floor-exterior-jets-and-steering-budgets).
+
 ## Ownership and references
 
 - [#167 — Map and GeometryProvider error budgets](https://github.com/rhythmatician/FractalSync/issues/167): common error aggregation and adaptive query/refinement decisions.

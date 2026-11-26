@@ -63,6 +63,10 @@ In the unrestricted closed-set model, the radial profile gives the intrinsic dis
 
 The flat-Shore result is stronger than a local stability calculation: for two points on an infinite straight Shore, the threshold $L=\pi\epsilon$ separates distances for which a Shore segment is minimizing from distances admitting a strictly shorter excursion. At or below the threshold every minimizing path stays on the segment, although it may pause. The proof allows arbitrary absolutely continuous paths, including paths that backtrack or travel far from the Shore. Above the threshold, existence of a shorter path does not classify every minimizer or establish the global cut locus. See the [radial profile](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/160-radial-profile.md) and [flat-Shore minimum](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/160-flat-global-minimum.md).
 
+## Turning on trap contours
+
+The fixed second-iterate trap studies give exact contour lifts, near-saddle steering budgets, and a comparison of three metrics on prescribed arcs. See [the steering studies](Research-Results#shore-floor-exterior-jets-and-steering-budgets).
+
 ## Proof references (pinned research snapshot)
 
 - [Exact radial profile](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/160-radial-profile.md) and [AC path infimum](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/160-absolute-continuous-paths.md)
