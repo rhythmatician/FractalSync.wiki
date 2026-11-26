@@ -62,6 +62,13 @@ Lean 4.24.0 checked 28 added theorems and lemmas in [the verified revision](http
 - **Period-two attachment.** The bulb ruler is $d-2d^2$, where $d$ is the distance to the Shore from inside the bulb. Two smooth signed rulers and a positive quartic floor give a local $C^2$ conformal metric through the attachment. For horizontal crossings at height $y$, the gap opens as $(11/4)y^2$ to leading order, so offsets of order $\sqrt{\varepsilon}$ affect the crossing length at floor $\varepsilon$. The calculation uses a local fixture for these two components. [Period-two study](https://github.com/rhythmatician/FractalSync/blob/00fd5724e57b7c6fcf68d50ff98f7e55fd7f680c/docs/research/184-period-two-attachment.md)
 - **Exact point-trap contours.** Lean verifies that the anchored square-root lift preserves the trap level and has the stated tangent derivative and conformal speed. The winding calculation gives two phase turns for one loop on the outer contour. A binary64 benchmark at 512 steps measured drift of about $5.2\times10^{-17}$ for the lift and $2.1\times10^{-3}$ for Euler under equal phase increments. [Exact contour study](https://github.com/rhythmatician/FractalSync/blob/00fd5724e57b7c6fcf68d50ff98f7e55fd7f680c/docs/research/185-exact-trap-contours.md)
 
+## Exterior ruler bounds and trap-saddle turning
+
+Lean 4.24.0 checked 14 added theorems in [the verified revision](https://github.com/rhythmatician/FractalSync/commit/910b2279dfae7c0570bfc9ef026c478d29630547).
+
+- **Exterior ruler.** Escape-tail bounds for the Green function and its gradient give an interval for the exterior conformal ruler. At $c=0.2501$, two extra iterates after the escape guard reduced the interval width to $4.7\times10^{-13}$ in the interval-arithmetic study. Far offshore the ruler grows as $|c|\log|c|$, so its ratio to Shore distance is unbounded. Lean checks the step bounds, finite envelope, and quotient enclosure. [Exterior ruler study](https://github.com/rhythmatician/FractalSync/blob/910b2279dfae7c0570bfc9ef026c478d29630547/docs/research/184-exterior-ruler-bounds.md)
+- **Trap-saddle turning.** Lean checks the second phase derivative of the exact contour lift and its normalized heading formula. The curvature analysis shows that the turn concentrates near the saddle as the level approaches it. The limiting turn there is a quarter turn with opposite signs on the inner and outer levels, and fixed positive speed demands unbounded steering acceleration. [Trap-saddle study](https://github.com/rhythmatician/FractalSync/blob/910b2279dfae7c0570bfc9ef026c478d29630547/docs/research/185-trap-saddle-curvature.md)
+
 ## Research and empirical evidence still needed
 
 | Question | Current distinction | Source / next work |
