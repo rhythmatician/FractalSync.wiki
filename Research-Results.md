@@ -1,16 +1,13 @@
 # Research Results
 
-This index organizes mathematical and empirical work by concept, not by the chronological order in which proofs were added. It is a navigation aid, not a substitute for the actual statements, hypotheses, code or acceptance records.
+This page tracks FractalSync’s mathematical proofs, numerical experiments, runtime diagnostics, and audiovisual research. The results below cover the geometry and Physics of Shore crossings, navigation, Julia sensitivity, and early music and playback studies.
 
-## Reviewed research snapshot
+## Scope and verification
 
-- [PR #164](https://github.com/rhythmatician/FractalSync/pull/164) was merged at [`c9ea382`](https://github.com/rhythmatician/FractalSync/commit/c9ea382bf1f620f72f0f8b4bd19583a06d56f66a). This page reviews that merged revision.
-- The [formal inventory](https://github.com/rhythmatician/FractalSync/blob/c9ea382bf1f620f72f0f8b4bd19583a06d56f66a/formal/README.md) records 1,604 proved theorem/lemma declarations in 146 modules, including supporting lemmas and private helpers. This is a snapshot count, not a measure of independent discoveries.
-- [Research notes index](https://github.com/rhythmatician/FractalSync/blob/c9ea382bf1f620f72f0f8b4bd19583a06d56f66a/docs/research/README.md) · [Verification record](https://github.com/rhythmatician/FractalSync/blob/c9ea382bf1f620f72f0f8b4bd19583a06d56f66a/docs/research/verification.md) · [Lean package](https://github.com/rhythmatician/FractalSync/tree/c9ea382bf1f620f72f0f8b4bd19583a06d56f66a/formal).
+- PR #164 established the shared Lean package. This index includes subsequent merged research through PR #211. [Foundation PR](https://github.com/rhythmatician/FractalSync/pull/164), [latest reviewed revision](https://github.com/rhythmatician/FractalSync/commit/67b887d136bcedcaf6f2ea3198496d3338f29536)
+- At that revision, Lean 4.24.0 checked 1,813 theorem and lemma declarations across 155 result modules and 14 support modules. The transitive axiom audit covered 3,996 declarations. The statements specify the assumptions needed for each proof. Compiled provider accuracy, numerical behavior, and perceptual outcomes are evaluated in the studies below. [Formal inventory](https://github.com/rhythmatician/FractalSync/blob/main/formal/README.md), [research notes and reproduction commands](https://github.com/rhythmatician/FractalSync/blob/main/docs/research/README.md)
 
-The research package is merged, but its conditional mathematical results are not automatically guarantees about the compiled runtime. Consult the linked immutable revision, formal signatures and verification record for proof scope. Do not infer publication novelty from machine checking.
-
-## Established mathematical results at the reviewed snapshot
+## Established mathematical results
 
 | Concept | Checked result and boundary | Proof/evidence | Application |
 | --- | --- | --- | --- |
