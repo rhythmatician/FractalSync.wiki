@@ -8,7 +8,7 @@ The wiki is the reader-oriented entry point. Keep executable contracts and evide
 | --- | --- |
 | GitHub Wiki | Explain the system, organize established knowledge, connect concepts, and provide source links. |
 | GitHub Issues | Specify outstanding work, priorities, acceptance criteria, blockers and ownership. |
-| `docs/research/` | Detailed mathematical derivations, experimental evidence, negative results, and research history. While #164 is a draft, use its pinned research sources. |
+| `docs/research/` | Detailed mathematical derivations, experimental evidence, negative results, and research history. Cite pinned research revisions when describing proof status. |
 | `formal/` | Machine-checked definitions, proofs, dependency pins, theorem inventory and proof verification entry points. |
 | ADRs | Accepted architectural decisions, rationale, and superseded decisions. |
 | Pull requests | Review, integration, exact change evidence and verification. |

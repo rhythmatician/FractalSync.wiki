@@ -26,7 +26,7 @@ This wiki is the project's **curated knowledge base**: a guide to the ideas, est
 | Architecture decisions | [ADRs](https://github.com/rhythmatician/FractalSync/tree/main/docs/adr) |
 | Executable semantics | [runtime-core](https://github.com/rhythmatician/FractalSync/tree/main/runtime-core) and its parity tests |
 | Outstanding work | [Issues](https://github.com/rhythmatician/FractalSync/issues) |
-| Mathematical evidence | [Research results](Research-Results), [draft PR #164](https://github.com/rhythmatician/FractalSync/pull/164) |
+| Mathematical evidence | [Research results](Research-Results), [PR #164](https://github.com/rhythmatician/FractalSync/pull/164) |
 | Agent instructions | [AGENTS.md](https://github.com/rhythmatician/FractalSync/blob/main/AGENTS.md) and [docs/agents](https://github.com/rhythmatician/FractalSync/tree/main/docs/agents) |
 
-The initial research index is pinned to a reviewed draft-PR snapshot; it does not claim those proofs or application changes are merged. Follow the live PR and relevant issues for current status.
+PR #164 merged the research package into main. Its mathematical guarantees remain subject to their stated hypotheses and do not by themselves certify runtime behavior.

@@ -31,7 +31,7 @@ This diagram describes the destination architecture, not the completion status o
 | `backend` (Python) | Training, models, optimization, datasets, experiment orchestration and export. Differentiable mirrors are explicit parity-tested exceptions. |
 | `frontend` (TypeScript/React) | Browser audio acquisition, rendering, UI, lifecycle and inference orchestration. |
 | `wasm-orbit` | Thin WebAssembly bindings to the Rust authority. |
-| `formal` (draft research package) | Development-time mathematical verification, not a replacement runtime. |
+| `formal` (research package) | Development-time mathematical verification, not a replacement runtime. |
 
 Read [ADR 0001](https://github.com/rhythmatician/FractalSync/blob/main/docs/adr/0001-rust-first-parity.md) before changing a shared semantic boundary. The [domain contract](https://github.com/rhythmatician/FractalSync/blob/main/docs/DOMAIN_CONTRACT.md) defines the intended behavior; the [equations](https://github.com/rhythmatician/FractalSync/blob/main/docs/equations.md), accepted ADRs, current code and scoped issue decisions distinguish mathematical design from current implementation.
 

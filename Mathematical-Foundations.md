@@ -49,6 +49,6 @@ The connection is derived from this same metric, and the continuous work-energy 
 ## Sources
 
 - [Adopted metric and validation](https://github.com/rhythmatician/FractalSync/issues/120)
-- [Lean scale-metric foundations, draft research](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/157-scale-metric.md)
-- [Differential mechanics, draft research](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-differential-mechanics.md)
+- [Lean scale-metric foundations, research](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/157-scale-metric.md)
+- [Differential mechanics, research](https://github.com/rhythmatician/FractalSync/blob/57a1650fe5a2d8ce6254434252ecc0ce2e24cdd2/docs/research/159-differential-mechanics.md)
 - [[Research Results]] — proof status and application links.
