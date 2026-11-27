@@ -174,6 +174,12 @@ The proof takes the normal chart and its density bounds as inputs. Applying it i
 
 - **Rounded metric enclosure.** Using the compiled matrix's maximum absolute row sum tightened the retained replay's length upper bound from 475,492 to 80,923. The same witness reaches frame 698. [Raster bound](https://github.com/rhythmatician/FractalSync/blob/f0d4fac2b38714302fecdcef3315c27f426f23bb/docs/research/174-raster-route-bounds.md)
 
+## Runtime evidence for motion certificates
+
+- **Map and sampled action.** In-window raster waypoint search now supports unions of arrival balls and uses an admissible graph-specific bound. The sampled-action evaluator accepts certified speed allowances on contiguous sample-clock panels. Production speed allowances still need a source. [Map bounds](https://github.com/rhythmatician/FractalSync/blob/33e7976ab4fdb8fd8aed672579425be55a74ff74/docs/research/174-raster-route-bounds.md), [Action bounds](https://github.com/rhythmatician/FractalSync/blob/33e7976ab4fdb8fd8aed672579425be55a74ff74/docs/research/169-crossing-work-cap.md)
+- **RK4 traces.** The published accepted trace now supplies the actual stages and substep values used by the pinned rational checker. Adaptive step selection and general provider correspondence remain open. [Arithmetic checks](https://github.com/rhythmatician/FractalSync/blob/33e7976ab4fdb8fd8aed672579425be55a74ff74/docs/research/159-rk-operation-errors.md)
+- **Transport and harmonics.** Experimental accepted traces carry a transported gesture reference across continuous epochs. The weighted harmonic comparison consumes its phasor once per sample and refuses mixed epochs. Production gesture integration and angle error evidence remain open. [Harmonic comparison](https://github.com/rhythmatician/FractalSync/blob/33e7976ab4fdb8fd8aed672579425be55a74ff74/docs/research/163-covariant-phase-harmonics.md)
+
 ## What transfers to a different target or measurement?
 
 - **Onset density and section readiness.** The earlier test found a gain on future counts from the same onset detector. On five song holdouts with separately generated SongFormer joins, the largest mean average-precision gain was about 0.002 and the four-second score fell. The report reproduced byte for byte using both the installed analysis binding and a wheel built from source. Keep the continuous density as an offline candidate pending broader data and a matched Player experiment. [Cross-target ablation](https://github.com/rhythmatician/FractalSync/pull/218)
