@@ -140,6 +140,12 @@ The foundational metric, formalization boundary, mechanics, distance geometry, s
 - **Four-substep RK4.** Lean composes the recorded local residual premises into phase and signed-work bounds over the quadratic fixture horizon. At 16 outer steps the bounds are 3/256 and 11/144 on the ideal time grid. [Phase and work certificate](https://github.com/rhythmatician/FractalSync/blob/7906b461f7a39e8f72951d8ff85dfdaf24afab6e/docs/research/159-rk-operation-errors.md)
 - **First exit.** Lean checks the local window argument used by the raster bound. Any trajectory that leaves pays at least the prefix length to the first certified boundary radius. [First-exit proof](https://github.com/rhythmatician/FractalSync/blob/7906b461f7a39e8f72951d8ff85dfdaf24afab6e/formal/FractalSync/OperationalWindowExit.lean)
 
+## Keplerian musical gestures
+
+For a fixed focus-relative ellipse in a normal chart, equal advances of musical phase sweep equal Riemannian area. Lean checks that the phase has a unique inverse over one revolution. The clock reduces to classical Kepler timing at constant unit density. If the pullback density stays between $l$ and $U$ on the radial fan, a phase residual $\varepsilon$ bounds the anomaly error by $\varepsilon/[(l/U)(1-e)]$. [Kepler gesture study](https://github.com/rhythmatician/FractalSync/blob/812ac7f9b6a5e59670aaf4af5273513e23c01fd8/docs/research/kepler-musical-gestures.md)
+
+The proof takes the normal chart and its density bounds as inputs. Applying it in the Map requires those certificates for the selected gesture. The study treats free Physics, tracking, and modulation of moving orbital elements separately. [Formalization and review](https://github.com/rhythmatician/FractalSync/pull/233)
+
 ## What transfers to a different target or measurement?
 
 - **Onset density and section readiness.** The earlier test found a gain on future counts from the same onset detector. On five song holdouts with separately generated SongFormer joins, the largest mean average-precision gain was about 0.002 and the four-second score fell. The report reproduced byte for byte using both the installed analysis binding and a wheel built from source. Keep the continuous density as an offline candidate pending broader data and a matched Player experiment. [Cross-target ablation](https://github.com/rhythmatician/FractalSync/pull/218)
