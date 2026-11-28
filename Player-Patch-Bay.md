@@ -13,6 +13,8 @@ The complex differential $-(\lambda'/\lambda)\,dc$ supplies both local rates. Th
 
 [PR #270](https://github.com/rhythmatician/FractalSync/pull/270) shipped both contours and a versioned pre-action location input for ControlsV2 training and ONNX inference. It includes position, planar velocity, scale and turn response on two local intrinsic axes, and a validity flag.
 
+The Lean follow-up covers the marked branch, exact contours, pure-effect headings, and when those headings stay perpendicular in the Map Surface metric. [Issue #271](https://github.com/rhythmatician/FractalSync/issues/271)
+
 ## Control contract and teaching order
 
 In **Distinct Directions**, one source drives scale and the other drives turn. The Player holds the gains and can mute either source. In **Rotating Vectors**, the two sources can contribute to both effects through small matrices. Their phases then determine reinforcement and cancellation. Rust translates requested effect rates into Map Surface motion and reports unavailable or limited responses. Reference and realized rates need separate evidence.
