@@ -192,6 +192,8 @@ The proof takes the normal chart and its density bounds as inputs. Applying it i
 
 - **Variable-metric sampled action.** Two analytic affine-field rollouts supply independent motion tubes, including one geodesic along which the metric changes. An independent rational checker separately verifies the compiled action enclosure and bounds its nominal discrepancy on the quadratic fixture. [Reference tubes](https://github.com/rhythmatician/FractalSync/blob/80ecc1dc291829ccbe11a60b8237f01b8724424e/docs/research/169-crossing-work-cap.md)
 
+- **Continuous tubes from nominal dynamics.** The frozen prepared-field rollout can derive a position and velocity enclosure over the represented RK substeps from spline acceleration bounds, initial uncertainty, and the recorded held control. A driven, damped anisotropic quadratic fixture verifies the composition with compiled sampled action. Wall forces and task-level exclusion remain open. [Validated reference tubes](https://github.com/rhythmatician/FractalSync/blob/854b7e78bf1f7a120f86477d743c550e473b7c9a/docs/research/169-crossing-work-cap.md)
+
 ## What transfers to a different target or measurement?
 
 - **Onset density and section readiness.** The earlier test found a gain on future counts from the same onset detector. On five song holdouts with separately generated SongFormer joins, the largest mean average-precision gain was about 0.002 and the four-second score fell. The report reproduced byte for byte using both the installed analysis binding and a wheel built from source. Keep the continuous density as an offline candidate pending broader data and a matched Player experiment. [Cross-target ablation](https://github.com/rhythmatician/FractalSync/pull/218)
