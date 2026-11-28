@@ -194,6 +194,10 @@ The proof takes the normal chart and its density bounds as inputs. Applying it i
 
 - **Continuous tubes from nominal dynamics.** The frozen prepared-field rollout can derive a position and velocity enclosure over the represented RK substeps from spline acceleration bounds, initial uncertainty, and the recorded held control. A driven, damped anisotropic quadratic fixture verifies the composition with compiled sampled action. Wall forces and task-level exclusion remain open. [Validated reference tubes](https://github.com/rhythmatician/FractalSync/blob/854b7e78bf1f7a120f86477d743c550e473b7c9a/docs/research/169-crossing-work-cap.md)
 
+## Exterior bowl prototype
+
+In a flat metric, the quartic logarithmic bowl returned radial and tangential launches after crossing radius 2. At the finer step the radial launch returned at 5.922 model-time units. The tangential launch turned through 0.960 radians during its first exterior excursion and returned at 6.818. Halving the step reduced maximum energy error by about four in both trials. The prototype leaves Map geometry, exterior handoff, and cockpit playability to the next experiment. [Prototype source](https://github.com/rhythmatician/FractalSync/blob/081fa489c9590ca6fc8ea1cd5119aec730741b82/runtime-core/examples/prototype_exterior_bowl.rs)
+
 ## What transfers to a different target or measurement?
 
 - **Onset density and section readiness.** The earlier test found a gain on future counts from the same onset detector. On five song holdouts with separately generated SongFormer joins, the largest mean average-precision gain was about 0.002 and the four-second score fell. The report reproduced byte for byte using both the installed analysis binding and a wheel built from source. Keep the continuous density as an offline candidate pending broader data and a matched Player experiment. [Cross-target ablation](https://github.com/rhythmatician/FractalSync/pull/218)
