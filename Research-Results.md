@@ -184,6 +184,8 @@ The proof takes the normal chart and its density bounds as inputs. Applying it i
 
 - **Committed RK4 travel.** The trace now encloses the Euclidean length of the polygon through accepted substep endpoints. An independent rational checker verified upper bounds for all 32 recorded outer steps. [Chord length](https://github.com/rhythmatician/FractalSync/blob/8fcbacdc908d969e593e95accb1a84dd9ca6f23c/docs/research/159-rk-operation-errors.md#committed-chord-displacement-defect)
 
+- **Intrinsic length of committed chords.** The frozen rollout brackets its accepted polygon in the nominal spline metric using the same regional checks and directed length arithmetic as route edges. The constant-metric regression encloses the analytic length. [Intrinsic chord length](https://github.com/rhythmatician/FractalSync/blob/3bd4b78875f1b219c27a3dc6bfbd638a72431b4f/docs/research/159-rk-operation-errors.md#intrinsic-length-of-accepted-chords)
+
 ## What transfers to a different target or measurement?
 
 - **Onset density and section readiness.** The earlier test found a gain on future counts from the same onset detector. On five song holdouts with separately generated SongFormer joins, the largest mean average-precision gain was about 0.002 and the four-second score fell. The report reproduced byte for byte using both the installed analysis binding and a wheel built from source. Keep the continuous density as an offline candidate pending broader data and a matched Player experiment. [Cross-target ablation](https://github.com/rhythmatician/FractalSync/pull/218)
