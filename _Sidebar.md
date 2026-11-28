@@ -15,6 +15,7 @@
 **Music and learning**
 
 - [[The Player and Audio]]
+- [[Player Patch Bay]]
 
 **Research and development**
 
