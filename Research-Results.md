@@ -190,6 +190,8 @@ The proof takes the normal chart and its density bounds as inputs. Applying it i
 
 - **Sampled action and continuous reference travel.** Accepted RK panels record compiled kinetic samples. An independently certified position and velocity tube bounds the travel missed by those samples. The constant-field fixture verifies the complete calculation. Variable-field rollouts still need independent tube evidence. [Sampled action](https://github.com/rhythmatician/FractalSync/blob/b6fa5204950e08db509af3f7d9985812b90fe66b/docs/research/169-crossing-work-cap.md)
 
+- **Variable-metric sampled action.** Two analytic affine-field rollouts supply independent motion tubes, including one geodesic along which the metric changes. An independent rational checker separately verifies the compiled action enclosure and bounds its nominal discrepancy on the quadratic fixture. [Reference tubes](https://github.com/rhythmatician/FractalSync/blob/80ecc1dc291829ccbe11a60b8237f01b8724424e/docs/research/169-crossing-work-cap.md)
+
 ## What transfers to a different target or measurement?
 
 - **Onset density and section readiness.** The earlier test found a gain on future counts from the same onset detector. On five song holdouts with separately generated SongFormer joins, the largest mean average-precision gain was about 0.002 and the four-second score fell. The report reproduced byte for byte using both the installed analysis binding and a wheel built from source. Keep the continuous density as an offline candidate pending broader data and a matched Player experiment. [Cross-target ablation](https://github.com/rhythmatician/FractalSync/pull/218)
