@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Project Overview]]
 - [[Artistic Vision and Design Philosophy]]
+- [[Geometry-First Visual Instrument Design]]
 - [[Glossary]]
 
 **Geometry and mechanics**

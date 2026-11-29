@@ -94,3 +94,5 @@ The machinery can be rigorous, deterministic, measurable, and explainable. The e
 ## Research and evaluation
 
 This page states the artistic direction rather than prescribing experiments. Work on the instrument's perceptual geometry and playability belongs in [#186](https://github.com/rhythmatician/FractalSync/issues/186); research into revelatory choreography and artistic evaluation belongs in [#187](https://github.com/rhythmatician/FractalSync/issues/187).
+
+[[Geometry-First Visual Instrument Design]] develops the broader design hypothesis behind making structured visual systems playable.
