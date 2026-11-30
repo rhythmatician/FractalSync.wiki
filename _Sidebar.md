@@ -17,6 +17,7 @@
 
 - [[The Player and Audio]]
 - [[Player Patch Bay]]
+- [[Lateralus Studio Choreography]]
 
 **Research and development**
 
@@ -26,3 +27,4 @@
 ---
 
 [Repository](https://github.com/rhythmatician/FractalSync) · [Issues](https://github.com/rhythmatician/FractalSync/issues) · [Pull requests](https://github.com/rhythmatician/FractalSync/pulls)
+
