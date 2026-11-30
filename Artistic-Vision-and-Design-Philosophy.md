@@ -96,3 +96,11 @@ The machinery can be rigorous, deterministic, measurable, and explainable. The e
 This page states the artistic direction rather than prescribing experiments. Work on the instrument's perceptual geometry and playability belongs in [#186](https://github.com/rhythmatician/FractalSync/issues/186); research into revelatory choreography and artistic evaluation belongs in [#187](https://github.com/rhythmatician/FractalSync/issues/187).
 
 [[Geometry-First Visual Instrument Design]] develops the broader design hypothesis behind making structured visual systems playable.
+
+## Lessons from the studio rehearsal
+
+Choose a visual idea for a passage and use musical events to articulate it. Bass slides, kick attacks, cymbal crashes, and lyric entrances can call for different motions and different timing. Repeated passages can retain a recognizable idea while changing their location or response.
+
+Continuity is part of the performance. Judge camera and seed motion across the outgoing passage, transition, and arrival with the audio playing. A mathematically smooth path still needs visual review. For reveals, work backward from the desired image and maintain framing constraints during the approach.
+
+Use measurements to diagnose what is happening, then evaluate the audience render in motion. A zoom level alone does not guarantee a filled frame, and a disconnected Julia set can appear joined at a particular scale and iteration budget. Preserve approved versions before substantial experiments.
