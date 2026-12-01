@@ -28,3 +28,20 @@ In **Distinct Directions**, one source drives scale and the other drives turn. T
 Each stage should preserve the earlier held-out trials. Compare training and ONNX replay, then check what the rendered Julia output actually communicates. The current fixed-binding prototype and reference solver are early steps. Motif and scale selection, authority over Physics, and evidence of generalization remain open.
 
 Related work: [#235](https://github.com/rhythmatician/FractalSync/issues/235), [#251](https://github.com/rhythmatician/FractalSync/issues/251), [#252](https://github.com/rhythmatician/FractalSync/issues/252), and [#263](https://github.com/rhythmatician/FractalSync/issues/263).
+
+## Choreography routing and automation
+
+The choreography editor is exploring a patch bay for connecting audio and modulation signals to controls. Its draft prototype illustrates the workspace and uses sample routes. The persistent routing model and evaluator described below are planned work. [Patch bay prototype PR #325](https://github.com/rhythmatician/FractalSync/pull/325)
+
+Audio and modulation have distinct types. A crossover can split audio into bands, and an RMS processor can turn a band into a level signal that modulates a compatible control. Ports also need semantic compatibility, including units and domains. A numeric representation alone does not establish that two signals can be connected.
+
+An eligible parameter can hold a constant or an automation envelope. A connection has its own modulation depth, which can itself be automated. The patch bay, routing matrix, and timeline are intended to present the same routing and parameter model. Revealing, hiding, pinning, or collapsing a lane changes the view, while the authored values and evaluated output stay the same. Automation lanes are independent of musical section markers.
+
+The proposed work is organized under [choreography architecture #289](https://github.com/rhythmatician/FractalSync/issues/289):
+
+- [Typed routing and parameter contracts #326](https://github.com/rhythmatician/FractalSync/issues/326) defines signal compatibility, persistent routes, parameter descriptors, serialization, and Rust evaluation.
+- [Routing workspace #327](https://github.com/rhythmatician/FractalSync/issues/327) covers the patch bay, matrix, selection, on-demand lanes, visibility modes, and track hierarchy, alongside the [regionless automation editor #320](https://github.com/rhythmatician/FractalSync/issues/320).
+- [Signal conditioning #328](https://github.com/rhythmatician/FractalSync/issues/328) covers shared processing and connection-specific transfer functions.
+- [Composable modulation #329](https://github.com/rhythmatician/FractalSync/issues/329) covers derived signals, buses, macros, and evaluation order.
+
+These proposals preserve the approved Lateralus reference and the [Rust-first runtime boundary](https://github.com/rhythmatician/FractalSync/blob/main/docs/adr/0001-rust-first-parity.md). See [[Lateralus Studio Choreography]] for the rehearsal and its evidence.
